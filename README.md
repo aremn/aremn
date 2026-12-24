@@ -4,11 +4,12 @@ AI Engineer in Belgrade. I build LLM agents, retrieval systems and the Python ba
 
 | Project | What it shows |
 | --- | --- |
-| [manual-rag](https://github.com/aremn/manual-rag) | Question answering over a 558-page manual with exact page citations. 86.4% precision and 67.9% recall on 14 labelled questions. |
-| [enterprise-agent](https://github.com/aremn/enterprise-agent) | Enterprise RAG Challenge 3 agent. Access and update rules are enforced in code, not only in the prompt. |
+| [manual-rag](https://github.com/aremn/manual-rag) | Agentic RAG that cites exact pages of a 558-page aviation manual. Three retrieval strategies benchmarked, the best with 86.4% deduplicated precision and 67.9% recall on 14 labelled questions. |
+| [enterprise-agent](https://github.com/aremn/enterprise-agent) | Prize-round finalist in Enterprise RAG Challenge 3. Role-based access and deterministic checks before record updates. |
 | [agent-runs](https://github.com/aremn/agent-runs) | FastAPI and PostgreSQL service for background agent runs. Survives client retries, worker crashes and cancellation. |
-| [therapy-notes](https://github.com/aremn/therapy-notes) | Windows app used by psychotherapists. Local speech recognition, and PII redaction before any cloud call. |
-| [homework-review-agent](https://github.com/aremn/homework-review-agent) | Async worker and Chrome extension that review course homework. |
+| [evalgate](https://github.com/aremn/evalgate) | Regression gate for LLM agents in CI. Repeated trials and a statistical test tell a real drop from noise. |
+| [therapy-notes](https://github.com/aremn/therapy-notes) | Windows app used by psychotherapists. Local speech recognition, an hour of audio in about four minutes, and reversible PII redaction before any cloud call. |
+| [homework-review-agent](https://github.com/aremn/homework-review-agent) | Dockerized Python worker that parses PDF and DOCX homework and grades it with OpenAI. |
 
 Several of these started as client work. The public versions are cleaned: client names, data and documents are removed.
 
