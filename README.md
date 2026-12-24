@@ -9,7 +9,6 @@ AI Engineer in Belgrade. I build LLM agents, retrieval systems and the Python ba
 | [agent-runs](https://github.com/aremn/agent-runs) | FastAPI and PostgreSQL service for background agent runs. Survives client retries, worker crashes and cancellation. |
 | [therapy-notes](https://github.com/aremn/therapy-notes) | Windows app used by psychotherapists. Local speech recognition, and PII redaction before any cloud call. |
 | [homework-review-agent](https://github.com/aremn/homework-review-agent) | Async worker and Chrome extension that review course homework. |
-| [invoice-reconciliation](https://github.com/aremn/invoice-reconciliation) | Take-home project. A model reads invoices, and code does the matching and the money. |
 
 Several of these started as client work. The public versions are cleaned: client names, data and documents are removed.
 
