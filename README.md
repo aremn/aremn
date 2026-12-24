@@ -16,4 +16,4 @@ Several of these started as client work. The public versions are cleaned: client
 
 **Stack:** Python, FastAPI, PostgreSQL, Docker, GCP, OpenAI, Gemini, Claude, MCP
 
-[LinkedIn](https://www.linkedin.com/in/armen-epremian) · armen.epremian.dev@gmail.com
+[Website](https://aremn.github.io) · [LinkedIn](https://www.linkedin.com/in/armen-epremian) · armen.epremian.dev@gmail.com
